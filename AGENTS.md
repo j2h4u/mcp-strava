@@ -32,7 +32,7 @@ The current runtime shape is a Docker-packaged local MCP server connected to the
 - Single-owner DuckDB process serving MCP over HTTP with an in-process mirror-refresh scheduler (`deploy/service.py`).
 - Dependencies are declared in `pyproject.toml` and managed with `uv`.
 ## Frameworks
-- `mcp` (`mcp>=1.28.1,<1.29`) - MCP SDK powering the HTTP tool surface in `interfaces/mcp_http.py`.
+- `mcp` (`mcp>=1.30.0,<1.31`) - MCP SDK powering the HTTP tool surface in `interfaces/mcp_http.py`.
 - `duckdb` (`duckdb>=1.5.4,<1.6`) - Embedded analytical database; the only runtime storage engine.
 - `PyYAML` (`PyYAML>=6.0.2,<7`) - Reference/config parsing.
 - `pytest` (dev/test extra) - Test framework; tests live in `tests/`.
