@@ -91,7 +91,9 @@ target-version = "py314"
 select = ["E4", "E7", "E9", "F", "I", "B", "BLE", "UP", "C4", "PIE", "ISC", "RSE", "FLY", "RUF", "PERF", "SIM", "PTH", "DTZ", "PGH", "PLE", "LOG", "G", "FURB", "RET", "N818", "PLR2004", "C901", "PLR0912", "PLR0915", "PLR0913"]
 # RUF001-003: ambiguous-unicode false positives on intentional Cyrillic in comments/docstrings.
 # ISC001: single-line implicit string concat — conflicts with `ruff format`.
-ignore = ["RUF001", "RUF002", "RUF003", "ISC001"]
+# ISC004: collection literal concatenation — the rule left preview in ruff 0.16; its five
+# sites are deliberate, and adopting it is a change of the sources on its own.
+ignore = ["RUF001", "RUF002", "RUF003", "ISC001", "ISC004"]
 
 [tool.ruff.lint.per-file-ignores]
 # PERF401 (manual list-comprehension) is a runtime-perf lint; test fixtures build
@@ -109,6 +111,8 @@ max-args = 7
 
 [tool.ruff.format]
 quote-style = "double"
+# ruff 0.16+ formats Markdown code blocks by default; the planning documents are not code.
+exclude = ["*.md"]
 
 # Type checking. Read by both basedpyright (CI gate) and pyright/Pylance (IDE);
 # basedpyright reads this [tool.pyright] table. basedpyright is a strict pyright
