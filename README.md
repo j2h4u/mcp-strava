@@ -220,7 +220,7 @@ The MCP server is read-only and factual. It does not expose sync, admin, debug, 
 - [Strava API access notes](docs/tech/strava-api-access.md) — subscription/tier requirements, endpoint impact, and the 2027 base-URL migration.
 
 **Operations**
-- [Deployment runbook](docs/tech/deployment.md) — gateway registration, DuckDB compaction, rollback, secret handling.
+- [Deployment runbook](docs/tech/deployment.md) — DuckDB compaction, secret handling.
 
 **Reference**
 - [Strava Kudos API field notes](docs/tech/kudos-api.md) — endpoint behavior for kudos data.

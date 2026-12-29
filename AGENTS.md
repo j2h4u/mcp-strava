@@ -15,7 +15,7 @@ The current runtime shape is a Docker-packaged local MCP server connected to the
 - **Rate limits**: Strava API calls are expensive and rate-limited; avoid plans that require full resync unless explicitly approved.
 - **MCP boundary**: MCP exposes factual workouts, analytics, reports, projections, and prepared aggregates only; operational sync/admin/debug capabilities stay below the MCP surface.
 - **Sync policy**: The local mirror refreshes through internal runtime policy; request-time freshness checks belong in core/application logic, not in MCP tool design.
-- **Deployment target**: Runtime should fit Docker and the local MCP gateway/network while keeping default serving local/container-network safe.
+- **Deployment target**: Runtime should fit Docker and the local MCP network while keeping default serving local/container-network safe.
 - **Local-first security**: Default HTTP serving must be local/container-network safe and avoid public unauthenticated exposure.
 - **Testing**: Existing behavior must remain verifiable with non-overlapping Just gates: `just check` for static quality (including workflow lint), `just unit` for pytest, `just runtime` for Docker/runtime smoke, and `just verify` for the full local gate.
 
